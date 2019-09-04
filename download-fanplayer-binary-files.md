@@ -6,7 +6,7 @@ link：https://pan.baidu.com/s/1tD0oZdMPS2vil-dHG3q6BQ
 passcode：c05e 
 
 
-### fanplayer v1.6.7
+### fanplayer v1.6.6
 link：https://pan.baidu.com/s/1eaLX1mTgSKqPRXzYsk0EUQ 
 
 passcode：hvu9 
