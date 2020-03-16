@@ -1,9 +1,9 @@
 you can download the fanplayer binary files here:
 
 ### fanplayer v1.6.8
-link: https://pan.baidu.com/s/1Lof0NRfp4wy4A3v5TuLFUQ 
+link: https://pan.baidu.com/s/1ZBJm64g9-EXr4BCnrycHrg 
 
-passcode: caoe 
+passcode: 3iyn 
 
 
 ### fanplayer v1.6.7
