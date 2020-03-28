@@ -1,6 +1,12 @@
 you can download the fanplayer binary files here:
 
 ### fanplayer v1.6.8
+link: https://pan.baidu.com/s/11j505wWpLIbSC4-kKTvKRQ 
+
+passcode: rpkr
+
+
+### fanplayer v1.6.8
 link: https://pan.baidu.com/s/1kGlIOsQ_ycV6xRTHLvfu9A 
 
 passcode: mlas
