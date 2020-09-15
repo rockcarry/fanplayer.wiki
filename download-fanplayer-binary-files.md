@@ -1,5 +1,9 @@
 you can download the fanplayer binary files here:
 
+### fanplayer v1.7.0 and above
+https://github.com/rockcarry/fanplayer-binary
+
+
 ### fanplayer v1.6.10
 link: https://pan.baidu.com/s/1CXSk1pIKvdsbpw_dbCNptg 
 
