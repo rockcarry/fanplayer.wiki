@@ -18,6 +18,7 @@ win32 平台，需要配置初始化参数：
 
 
 
+
 android 平台，需要配置初始化参数：
     video_hwaccel    = 1;
 
