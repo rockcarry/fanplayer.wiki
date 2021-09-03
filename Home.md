@@ -5,7 +5,7 @@
 
 ## ffmpeg & fanplayer 编译方法
 
-[build ffmpeg for win32](https://github.com/rockcarry/fanplayer/wiki/build-ffmpeg-for-win32)
+[build ffmpeg for windows](https://github.com/rockcarry/fanplayer/wiki/build-ffmpeg-for-win32)
 
 [build ffmpeg for android](https://github.com/rockcarry/fanplayer/wiki/build-ffmpeg-for-android)
 
