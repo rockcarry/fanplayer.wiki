@@ -7,11 +7,11 @@ enviroment needed:
 
 1. install msys + git
 
-2. install android ndk, and export $NDK_HOME enviroment variable
+2. install android ndk, and export $ANDROID_NDK_HOME enviroment variable
 
-3. execute build_ffmpeg_for_android.sh
-
-   ./build_ffmpeg_for_android.sh
+3. execute build_fanplayer_jni.sh script
+   cd fanplayer/player-android/jni
+   ./build_fanplayer_jni.sh
 
 
 
@@ -26,14 +26,14 @@ enviroment needed:
 2. download & install git android ndk
 
 
-3. export $NDK_HOME enviroment variable
+3. export $ANDROID_NDK_HOME enviroment variable
 
 
-4. execute build_ffmpeg_for_android.sh
+4. execute build_fanplayer_jni.sh script
+   cd fanplayer/player-android/jni
+   ./build_fanplayer_jni.sh
 
-   ./build_ffmpeg_for_android.sh
 
-
-
+you will get ffmpeg library files in _install directory.
 
 
