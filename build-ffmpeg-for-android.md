@@ -23,7 +23,7 @@ enviroment needed:
 1. install git, sudo apt-get install git-core
 
 
-2. download & install git android ndk
+2. download & install android ndk
 
 
 3. export $ANDROID_NDK_HOME enviroment variable
@@ -32,6 +32,7 @@ enviroment needed:
 4. execute build_fanplayer_jni.sh script  
    cd fanplayer/player-android/jni  
    ./build_fanplayer_jni.sh  
+
 
 
 you will get ffmpeg library files in _install directory.
