@@ -9,9 +9,9 @@ enviroment needed:
 
 2. install android ndk, and export $ANDROID_NDK_HOME enviroment variable
 
-3. execute build_fanplayer_jni.sh script
-   cd fanplayer/player-android/jni
-   ./build_fanplayer_jni.sh
+3. execute build_fanplayer_jni.sh script  
+   cd fanplayer/player-android/jni  
+   ./build_fanplayer_jni.sh  
 
 
 
@@ -29,9 +29,9 @@ enviroment needed:
 3. export $ANDROID_NDK_HOME enviroment variable
 
 
-4. execute build_fanplayer_jni.sh script
-   cd fanplayer/player-android/jni
-   ./build_fanplayer_jni.sh
+4. execute build_fanplayer_jni.sh script  
+   cd fanplayer/player-android/jni  
+   ./build_fanplayer_jni.sh  
 
 
 you will get ffmpeg library files in _install directory.
