@@ -13,7 +13,7 @@ you need install android-sdk and android-ndk.
 
 ### 1. build fanplayer jni library for apk.
 
-under fanplayer\player-android\jni dir, execute script build_fanplayer_jni.sh
+under fanplayer\player-android\jni dir, execute script build_fanplayer_jni.sh 
 (please check comments in file build_fanplayer_jni.sh)
 
 
