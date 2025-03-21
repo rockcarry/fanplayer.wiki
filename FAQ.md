@@ -17,10 +17,6 @@ win32 平台，需要配置初始化参数：
 
 注意：win32 平台需要 win7 及以上才支持 DXVA2 硬件加速解码，并且支持的编码方式跟具体的平台有关。
 
-
-android 平台，需要配置初始化参数：
-    video_hwaccel    = 1;
-
-
-
-
+### 3. 以 tcp 方式播放 rtsp 视频流
+修改 fanplayer.ini:
+    rtsp_transport   = 2; // 0 - auto, 1 - udp, 2 - tcp
